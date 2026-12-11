@@ -27,4 +27,4 @@ Open to junior and internship roles in AI engineering and data science, remote o
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ibrahim-abd-elhady-0b9734235) · iam.ibrahim.abd.elhadi@gmail.com
+[LinkedIn](https://www.linkedin.com/in/ibrahim-abd-elhady) · iam.ibrahim.abd.elhadi@gmail.com
