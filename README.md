@@ -16,7 +16,7 @@ Open to junior and internship roles in AI engineering and data science, remote o
 | Project | What it does | Stack |
 |---|---|---|
 | [BizBrain](https://github.com/ibrahim-abd-elhadi/BizBrain-project) | Pharmacy ERP plus a separate AI Brain: 14-day demand forecasts, stock-out risk, purchase-order proposals the manager approves, and a bilingual English/Arabic assistant. 970+ automated tests. | FastAPI, PostgreSQL, LangGraph, Gemini, LightGBM, React, Docker |
-| [Sales Forecasting](https://github.com/ibrahim-abd-elhadi/-Sales-Forecasting-and-Demand-Prediction) | Store-level sales and transactions forecasting on Kaggle's Ecuador store-sales data. Validation RMSLE 0.276, R² 0.966, served with Flask and Streamlit. | Python, LightGBM, pandas, Flask, Streamlit |
+| [Sales Forecasting](https://github.com/ibrahim-abd-elhadi/-Sales-Forecasting-and-Demand-Prediction) | Store-level sales and transactions forecasting on Kaggle's Ecuador store-sales data. Validation RMSLE 0.276, R² 0.966, served with Flask and Streamlit. [Live demo](https://huggingface.co/spaces/ibrahim-abd-elhady/store-sales-forecasting) | Python, LightGBM, pandas, Flask, Streamlit |
 
 ## Tech stack
 
