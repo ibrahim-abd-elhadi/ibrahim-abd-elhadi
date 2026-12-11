@@ -2,7 +2,7 @@
 
 AI Engineer and Data Scientist. I'm a senior Computer and Systems Engineering student at Zagazig University (GPA 3.8), and I build LLM agents, forecasting systems and the backends that run them.
 
-Open to junior and internship roles in AI engineering and data science, remote or in Cairo.
+Open to junior and internship roles in AI engineering and data science, remote or anywhere in Egypt.
 
 ## What I work on
 
